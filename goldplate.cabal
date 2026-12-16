@@ -52,7 +52,7 @@ Library
     Paths_goldplate
 
   Build-depends:
-    aeson                >= 1.4      && < 2.3,
+    aeson                >= 1.4      && < 2.4,
     aeson-pretty         >= 0.8      && < 0.9,
     async                >= 2.2      && < 2.3,
     base                 >= 4.11     && < 5,
